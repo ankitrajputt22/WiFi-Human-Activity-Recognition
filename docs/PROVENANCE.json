@@ -1,0 +1,460 @@
+{
+  "scope": "Independent portfolio copy; original workspace unchanged",
+  "copied_files": [
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/CMakeLists.txt",
+      "destination": "firmware/balanced_live_v1/CMakeLists.txt",
+      "source_sha256": "5b58554f47128d5dbe8ea05e361c1c4bea9e9616e53a009ac24f10c690f36b23"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/LICENSE",
+      "destination": "firmware/balanced_live_v1/LICENSE",
+      "source_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/live_check.py",
+      "destination": "firmware/balanced_live_v1/live_check.py",
+      "source_sha256": "a12ee0fd1b951921bf971cfd822db12d029bcb57fd084e817fcf0929c189f800"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/live_manifest.json",
+      "destination": "firmware/balanced_live_v1/live_manifest.json",
+      "source_sha256": "32eb5df33faa1e454ecad801459bc858702e9bd71545a62923aa8fee516b7a39"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/CMakeLists.txt",
+      "destination": "firmware/balanced_live_v1/main/CMakeLists.txt",
+      "source_sha256": "c9971bdc45e00451c32d8b5abe013abfe0e70c45069da3a39b8c0d152aa39cd4"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/Kconfig.projbuild",
+      "destination": "firmware/balanced_live_v1/main/Kconfig.projbuild",
+      "source_sha256": "b4e9c6ab74e731953f8be9ae11abf4846f36a25f1716cbb44cf6559440c2add7"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/app_main.cc",
+      "destination": "firmware/balanced_live_v1/main/app_main.cc",
+      "source_sha256": "ab6f2e52806c33b96dd98e4a86760ff5d7a828611c20ff02de8cc2e5159fc1b4"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_live_inference.cc",
+      "destination": "firmware/balanced_live_v1/main/har_live_inference.cc",
+      "source_sha256": "abc9c59b2c720e77b8b89e0d44e910188a976db2dcd4d12463640aca86b35c13"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_live_inference.h",
+      "destination": "firmware/balanced_live_v1/main/har_live_inference.h",
+      "source_sha256": "df048fcd684d6f5cf8cd28d4da3450da1a8c0d69f48ab6ec8f9fe16255c8bac6"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_live_window.h",
+      "destination": "firmware/balanced_live_v1/main/har_live_window.h",
+      "source_sha256": "05b077e1f2b06b79bcd40abd59b27dcb2d3dbd6600a8974d58012af44b20a820"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_model.cc",
+      "destination": "firmware/balanced_live_v1/main/har_model.cc",
+      "source_sha256": "287e7a2106cce20f62feb57dce7c1a29951d3812a306c42b2e6ee02e2fbb2f42"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_model.h",
+      "destination": "firmware/balanced_live_v1/main/har_model.h",
+      "source_sha256": "fc11caa90c4bf2bd1bcf8bcf3412bf756e75d8bb89a6219d29726359c9753488"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_preprocessing.h",
+      "destination": "firmware/balanced_live_v1/main/har_preprocessing.h",
+      "source_sha256": "b8fc9547acdffa6b170f34ee1f236915d8d3fc795a5e57210b61658b0e37ffdf"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/har_statistics160.h",
+      "destination": "firmware/balanced_live_v1/main/har_statistics160.h",
+      "source_sha256": "7d7fb4106f2a795d5e0a05716b81aaa39181cb0165850ea7c7214b838480793b"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/idf_component.yml",
+      "destination": "firmware/balanced_live_v1/main/idf_component.yml",
+      "source_sha256": "060d4b3500309862ae750c84fe7bf31e088e1161f24f0dcda513ce601514804f"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/live_radio.c",
+      "destination": "firmware/balanced_live_v1/main/live_radio.c",
+      "source_sha256": "cbe6978f1a266b2f35078776fb10c97b63767c98353f0c35839a52f020c06359"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/main/live_radio.h",
+      "destination": "firmware/balanced_live_v1/main/live_radio.h",
+      "source_sha256": "8887cd5c2e0db7b1f25bfabf43ba9651c6d4c61a6caa8ea07c84853165c29792"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/sdkconfig.defaults",
+      "destination": "firmware/balanced_live_v1/sdkconfig.defaults",
+      "source_sha256": "ee61cd167649b366e3b14fe968a83314a838651f595a1a9dddb6c3d6884fba64"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/CMakeLists.txt",
+      "destination": "firmware/balanced_replay_v1/CMakeLists.txt",
+      "source_sha256": "f5f38c8a7bb787a3be47c36b1348eb56b4ddf0ca7cbba32d37f5c4e00148ced8"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/CMakeLists.txt",
+      "destination": "firmware/balanced_replay_v1/main/CMakeLists.txt",
+      "source_sha256": "3839144650d501de69c8f4e2e49087f35c8cf8818063a9dc967119077aa1156f"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/Kconfig.projbuild",
+      "destination": "firmware/balanced_replay_v1/main/Kconfig.projbuild",
+      "source_sha256": "74026290a13bbdc703145c41132528b9ee8e8f53c262fd66befeb9bec0bfd7cb"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/app_main.cc",
+      "destination": "firmware/balanced_replay_v1/main/app_main.cc",
+      "source_sha256": "d02e1fd3bbf55dd6773b7b6a704f2500426653b37c8bd1b89d5e39628d45e9a3"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/har_inference.cc",
+      "destination": "firmware/balanced_replay_v1/main/har_inference.cc",
+      "source_sha256": "a1641c7db21bd526002254517c9213c7a343711b67d005c764f4facbfc987f68"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/har_inference.h",
+      "destination": "firmware/balanced_replay_v1/main/har_inference.h",
+      "source_sha256": "a162726e2440190bfe8798bcac6a09daea2b98ecc1a1c955a270bc9ab1fba474"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/har_model.cc",
+      "destination": "firmware/balanced_replay_v1/main/har_model.cc",
+      "source_sha256": "287e7a2106cce20f62feb57dce7c1a29951d3812a306c42b2e6ee02e2fbb2f42"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/har_model.h",
+      "destination": "firmware/balanced_replay_v1/main/har_model.h",
+      "source_sha256": "fc11caa90c4bf2bd1bcf8bcf3412bf756e75d8bb89a6219d29726359c9753488"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/har_statistics160.h",
+      "destination": "firmware/balanced_replay_v1/main/har_statistics160.h",
+      "source_sha256": "7d7fb4106f2a795d5e0a05716b81aaa39181cb0165850ea7c7214b838480793b"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/idf_component.yml",
+      "destination": "firmware/balanced_replay_v1/main/idf_component.yml",
+      "source_sha256": "060d4b3500309862ae750c84fe7bf31e088e1161f24f0dcda513ce601514804f"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/replay_sample.cc",
+      "destination": "firmware/balanced_replay_v1/main/replay_sample.cc",
+      "source_sha256": "b55cf48739ef4d09396002dbfa1b374fd2496156d8946f15344c619820acf7b6"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/main/replay_sample.h",
+      "destination": "firmware/balanced_replay_v1/main/replay_sample.h",
+      "source_sha256": "8646a927d7f2aed7fbf5451c2f72cdf65657a0bd8c0b095e65513bd60785c35e"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/replay_manifest.json",
+      "destination": "firmware/balanced_replay_v1/replay_manifest.json",
+      "source_sha256": "c8df19a04b3adf9295ad345eaeba0de7aafcae370ddb856bf61c77fddf77ef95"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_replay_v1/sdkconfig.defaults",
+      "destination": "firmware/balanced_replay_v1/sdkconfig.defaults",
+      "source_sha256": "850deca60a91b57949aef95711c87e24d88d895438422429ea09d0ea4f53a121"
+    },
+    {
+      "source": "Final project report and presentation/WifiHAR/WifiHAR/backups/working_20261110_190918/csi_send/CMakeLists.txt",
+      "destination": "firmware/sender/CMakeLists.txt",
+      "source_sha256": "739ba76f405da4c654555121d4816b82b624f3b2d75bc8ab1e14caaf6af39d9e"
+    },
+    {
+      "source": "Final project report and presentation/WifiHAR/WifiHAR/backups/working_20261110_190918/csi_send/dependencies.lock",
+      "destination": "firmware/sender/dependencies.lock",
+      "source_sha256": "cba4e75f9d5a2ba9eed967b793639a6cf5fe59c98e1fc0c653848e8c7833fdfe"
+    },
+    {
+      "source": "Final project report and presentation/WifiHAR/WifiHAR/backups/working_20261110_190918/csi_send/main/CMakeLists.txt",
+      "destination": "firmware/sender/main/CMakeLists.txt",
+      "source_sha256": "a2dc551d51aaadf2b0a1bae8e19064bdee9b4e258de1ecb25ff4ab5ab246d2df"
+    },
+    {
+      "source": "Final project report and presentation/WifiHAR/WifiHAR/backups/working_20261110_190918/csi_send/main/app_main.c",
+      "destination": "firmware/sender/main/app_main.c",
+      "source_sha256": "9c571e123d17aca70a6fab2d74079b1a4b36d13c24c0744801d67cfa42f70599"
+    },
+    {
+      "source": "Final project report and presentation/WifiHAR/WifiHAR/backups/working_20261110_190918/csi_send/main/idf_component.yml",
+      "destination": "firmware/sender/main/idf_component.yml",
+      "source_sha256": "8ca2c19d5e478d3043dab307f04c5ce543d9a9f6b1e136b6457f613cdf24316e"
+    },
+    {
+      "source": "Final project report and presentation/WifiHAR/WifiHAR/backups/working_20261110_190918/csi_send/sdkconfig.defaults",
+      "destination": "firmware/sender/sdkconfig.defaults",
+      "source_sha256": "4925aa2a457572a8e2e9c740c873ecb7b67be68262c8e3bb303ac8d4e58bebf7"
+    },
+    {
+      "source": "WifiHAR/deployment_work/balanced_live_v1/LICENSE",
+      "destination": "firmware/sender/LICENSE",
+      "source_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/CMakeLists.txt",
+      "destination": "firmware/raw_capture/CMakeLists.txt",
+      "source_sha256": "1e91554c06436454f54a5b5138c8384aa96e56092f78bfb17b8020445fbbe1a8"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/LICENSE",
+      "destination": "firmware/raw_capture/LICENSE",
+      "source_sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/collection_plan.json",
+      "destination": "firmware/raw_capture/collection_plan.json",
+      "source_sha256": "1f1125fe08c72dc59a05709008e00275f93a5c32a424f46bab60468280a0a2e0"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/main/CMakeLists.txt",
+      "destination": "firmware/raw_capture/main/CMakeLists.txt",
+      "source_sha256": "38e191a10bbbd1539a7c6d510462739f003a17cbe01cff2703dd0114b309fb19"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/main/app_main.c",
+      "destination": "firmware/raw_capture/main/app_main.c",
+      "source_sha256": "4cb0376afcfa4dd867b673e638f5f93ad047e85ee7c102aeb2bbeffbf026232a"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/main/idf_component.yml",
+      "destination": "firmware/raw_capture/main/idf_component.yml",
+      "source_sha256": "149da862eb8d737a4dbc8ad40d3aa44549dc3d6119eaebde01d6507513160a54"
+    },
+    {
+      "source": "WifiHAR/development_refresh/raw_capture_refresh_v1/sdkconfig.defaults",
+      "destination": "firmware/raw_capture/sdkconfig.defaults",
+      "source_sha256": "4e9e36b226a35e6f29309c795bfc2fbd4889bd1b0b7c879e64c392803187585f"
+    },
+    {
+      "source": "WifiHAR/har_ml/train_balanced.py",
+      "destination": "training/har_ml/train_balanced.py",
+      "source_sha256": "3fbadfd504ccb923df940d3f9b665c831acc57eed07b8141ef5685307a3cec22"
+    },
+    {
+      "source": "WifiHAR/har_ml/review_walking_errors.py",
+      "destination": "training/har_ml/review_walking_errors.py",
+      "source_sha256": "95ae6b076e261204a026b0998260aa18c3f418cfc0506c55e2a954808ff5501c"
+    },
+    {
+      "source": "WifiHAR/har_ml/export_improved.py",
+      "destination": "training/har_ml/export_improved.py",
+      "source_sha256": "591dc0c0544a6a107f0097fbff6d1f95a88349935d2a328ef38568926cd3badd"
+    },
+    {
+      "source": "WifiHAR/har_ml/prepare_statistics_replay.py",
+      "destination": "training/har_ml/prepare_statistics_replay.py",
+      "source_sha256": "36fc65a8dd9a093c371f2e4c0aba9ff2232363af45d3fb8d5382d6e4cba399de"
+    },
+    {
+      "source": "WifiHAR/har_ml/repeat_alternative.py",
+      "destination": "training/har_ml/repeat_alternative.py",
+      "source_sha256": "2a97cde520343d39b0af3a307d6f4a40d64a3e7dd0bbf98d8273d654994d9b79"
+    },
+    {
+      "source": "WifiHAR/har_ml/prepare_refresh.py",
+      "destination": "training/har_ml/prepare_refresh.py",
+      "source_sha256": "df60cc6469a1c0b6abef6ce5155784a26fb19e104940793e24b1dc06bdcc6f56"
+    },
+    {
+      "source": "WifiHAR/har_ml/summarize_improvement.py",
+      "destination": "training/har_ml/summarize_improvement.py",
+      "source_sha256": "b144d2c846644cafd0a388b188a9baede991361c95582d8b138c93e6461798b7"
+    },
+    {
+      "source": "WifiHAR/har_ml/verify_refresh_micro.py",
+      "destination": "training/har_ml/verify_refresh_micro.py",
+      "source_sha256": "bffdaa18552d79262ccb0d7adfc5e4979a6c608918df2e171367526373bfbdf2"
+    },
+    {
+      "source": "WifiHAR/har_ml/check_pipeline.py",
+      "destination": "training/har_ml/check_pipeline.py",
+      "source_sha256": "fee41450ae6d2c16669aedc6751c2cb19c7904b5cc4ee8c1e085efaa1507d914"
+    },
+    {
+      "source": "WifiHAR/har_ml/finish_S02_comparison.py",
+      "destination": "training/har_ml/finish_S02_comparison.py",
+      "source_sha256": "178d52b4e50cbe6a01cc17fe6cd34b769202aa161ac29550250664f37f0ae914"
+    },
+    {
+      "source": "WifiHAR/har_ml/evaluate_refresh_session.py",
+      "destination": "training/har_ml/evaluate_refresh_session.py",
+      "source_sha256": "5ef125313bc90c8fec8ebd907ea3a8377ef82ef45579fed241231b2fe1f7834e"
+    },
+    {
+      "source": "WifiHAR/har_ml/finish_mean_review.py",
+      "destination": "training/har_ml/finish_mean_review.py",
+      "source_sha256": "dc7d8ae0713aea9787a854e7be5baa964a6a3663eb5819187e5ad392c63c697e"
+    },
+    {
+      "source": "WifiHAR/har_ml/mean_reduced_review.py",
+      "destination": "training/har_ml/mean_reduced_review.py",
+      "source_sha256": "13f3a383326cf0da67eb3e66743e4f31b63fdfdee6dd6bb2a859ffde7bc5689d"
+    },
+    {
+      "source": "WifiHAR/har_ml/improve.py",
+      "destination": "training/har_ml/improve.py",
+      "source_sha256": "9192762e6fe41a6ffadc5a3982537044ffb10234eae984c2b6b6311c163c8bdd"
+    },
+    {
+      "source": "WifiHAR/har_ml/train_refresh.py",
+      "destination": "training/har_ml/train_refresh.py",
+      "source_sha256": "3f6c99af121720c5c641837671700448ccddff2a28daa181b66be098c7db2de7"
+    },
+    {
+      "source": "WifiHAR/har_ml/train.py",
+      "destination": "training/har_ml/train.py",
+      "source_sha256": "f891de132125904cdd8d5dcb7a084059cfc3d8d07bb77f69eeecbf48f0dc952e"
+    },
+    {
+      "source": "WifiHAR/har_ml/verify_S02_micro.py",
+      "destination": "training/har_ml/verify_S02_micro.py",
+      "source_sha256": "87e104f1aa8dd6f0d9a0109c19a4dce33a5ceab855b7629a52addfd3d76a50e8"
+    },
+    {
+      "source": "WifiHAR/har_ml/verify_balanced_micro.py",
+      "destination": "training/har_ml/verify_balanced_micro.py",
+      "source_sha256": "1f54c303996fee3bde9f341a8bf33949f9c113f113344e0e8bf1d703858e0b3d"
+    },
+    {
+      "source": "WifiHAR/har_ml/prepare.py",
+      "destination": "training/har_ml/prepare.py",
+      "source_sha256": "244b5b8bb996c84c2b37eaa7fb92849fb4c8d07a968ddb270e03f489f7320014"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_v3/requirements_locked.txt",
+      "destination": "training/requirements_original_environment.txt",
+      "source_sha256": "814d6c553b6277c84fbd65a9ccb4d4cb7ebe2165f54e2d5665098835df9802b1"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_v1/preprocessing_protocol.json",
+      "destination": "training/har_ml/run_v1/preprocessing_protocol.json",
+      "source_sha256": "5b43eebbbafbdb28d52d40af645ad60611c9d20a8e8f0f6eee3a2220d5b8a4df"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/preprocessing_protocol.json",
+      "destination": "training/har_ml/run_refresh_v1/preprocessing_protocol.json",
+      "source_sha256": "5b43eebbbafbdb28d52d40af645ad60611c9d20a8e8f0f6eee3a2220d5b8a4df"
+    },
+    {
+      "source": "WifiHAR/pilot_recorder/pilot_recorder.py",
+      "destination": "tools/pilot_recorder.py",
+      "source_sha256": "d093c5eb71a3bb8cf198f6c43784d484ad631841085cbc16bf55700c33030f84"
+    },
+    {
+      "source": "WifiHAR/development_refresh/refresh_recorder.py",
+      "destination": "tools/refresh_recorder.py",
+      "source_sha256": "8ec7d05070d175f16b6162ef9a15260a479a035b6888fe3082415b998fdc929f"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/models/balanced160_primary_fp32.tflite",
+      "destination": "models/balanced160_primary_fp32.tflite",
+      "source_sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/models/balanced160_seed20261122.keras",
+      "destination": "models/balanced160_seed20261122.keras",
+      "source_sha256": "3387d95372a17abfbedac02afa9106b5676452e82bcfa65b048b47d74348df09"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/balanced160_normalization.npz",
+      "destination": "models/balanced160_normalization.npz",
+      "source_sha256": "e8db13c03c030a760b028160f6ac65491324a7edd2fd6599ad1d8aec7e1e4bcc"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/comparison.csv",
+      "destination": "results/model_selection/comparison.csv",
+      "source_sha256": "5cc9ba729efd3649218d53e05f7f5693e135bca316860a3f73a9c21e820beb35"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/review_summary.json",
+      "destination": "results/model_selection/review_summary.json",
+      "source_sha256": "3f9ecd76e6c9b47b1e4a6baa7430f1018e82affc8e0b91a8d18d04e5214561e0"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/selected_S02_results.json",
+      "destination": "results/model_selection/selected_S02_results.json",
+      "source_sha256": "206fa21e3feba99f4dbc55cde9325bacd66dc6e6114a6b3267dc887647b96e1e"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/export_checks.json",
+      "destination": "results/model_selection/export_checks.json",
+      "source_sha256": "0f928e479b572b010a1106fd179822734b3e599d8885c6b545ec56007efcb645"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/micro_verification.json",
+      "destination": "results/model_selection/micro_verification.json",
+      "source_sha256": "75d150a2e77437d3f61dc3e800f84b0f76b94d9eebf9587738c232f3c2e9e253"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/verification.json",
+      "destination": "results/model_selection/verification.json",
+      "source_sha256": "ced321758d6469e96a31dfc215092dd7d15639143307db18eb25eb7b73c3f749"
+    },
+    {
+      "source": "WifiHAR/har_ml/run_refresh_v1/balanced_experiment_v1/selection_freeze.json",
+      "destination": "results/model_selection/selection_freeze.json",
+      "source_sha256": "652c853141fecf3dacaf9296b1aa9c2a22c770a69c98d4b059ea0dd7f9006395"
+    },
+    {
+      "source": "WifiHAR/deployment_work/board_results/balanced_live_v1/signal_check_results.json",
+      "destination": "results/device/signal_check_results.json",
+      "source_sha256": "8507a71364ff1e639dd08a88bf7e5ce8532282295be6bb90a43e64894381cd4f"
+    },
+    {
+      "source": "WifiHAR/deployment_work/board_results/balanced_replay_v1/screenshot_results.json",
+      "destination": "results/device/screenshot_results.json",
+      "source_sha256": "f3d4f5f20635a770085405ac9ed274012a5a3af340bf99f95249941057ddc6ce"
+    },
+    {
+      "source": "WifiHAR/ece401_report/output/diagrams/System_Flow.drawio",
+      "destination": "docs/diagrams/System_Flow.drawio",
+      "source_sha256": "268f4623d5ff16ae61e2c2d03b35e7949410885af0ab3b974a1005970e40c3f0"
+    },
+    {
+      "source": "WifiHAR/ece401_report/output/diagrams/CSI_Processing.drawio",
+      "destination": "docs/diagrams/CSI_Processing.drawio",
+      "source_sha256": "8f29a8124d77fb226ed9ea27d6b81850a32587b6868337155b54f08f51480f46"
+    },
+    {
+      "source": "WifiHAR/ece401_report/draft_work/System_Flow_drawio_preview.png",
+      "destination": "docs/images/System_Flow_drawio_preview.png",
+      "source_sha256": "885b277896157313e2b7b3a87d6807e1b7b4cf1fbc978e8d7b2c9f6e8f33496c"
+    },
+    {
+      "source": "WifiHAR/ece401_report/draft_work/CSI_Processing_drawio_preview.png",
+      "destination": "docs/images/CSI_Processing_drawio_preview.png",
+      "source_sha256": "ac13993489da920fb4f8610dc24bd318bafb71c2a83fe349ba492081065331a7"
+    },
+    {
+      "source": "WifiHAR/ece401_report/draft_work/development_chart.png",
+      "destination": "docs/images/development_chart.png",
+      "source_sha256": "c12b67fe7bbd4f82e81de3f5fc8de7c5af24567ce7b9b4312e266435699d067b"
+    },
+    {
+      "source": "WifiHAR/ece401_report/draft_work/confusion.png",
+      "destination": "docs/images/confusion.png",
+      "source_sha256": "c0e816d7c26579170032ff746031d2cd2a7321d87c746f65888488d3d1e18fe7"
+    },
+    {
+      "source": "WifiHAR/ece401_report/draft_work/recall_chart.png",
+      "destination": "docs/images/recall_chart.png",
+      "source_sha256": "ca4ca3bf94c2db7419e77f7a0c4f83034548e9d3f73f0b54ec9d452962aafa6a"
+    },
+    {
+      "source": "WifiHAR/ece401_report/draft_work/timing_chart.png",
+      "destination": "docs/images/timing_chart.png",
+      "source_sha256": "e7a9be65183232b74ce8727d87d0d9c1634c107b7bf8a2166920b55c7117b295"
+    },
+    {
+      "source": "WifiHAR/ece401_report/output/WiFiHAR_Report_Charts.xlsx",
+      "destination": "docs/charts/Results_Charts.xlsx",
+      "source_sha256": "853e54ae68c76e7aff1241b73374279a91da44e0f8168c81835fc3ab1c1c26cc"
+    }
+  ]
+}

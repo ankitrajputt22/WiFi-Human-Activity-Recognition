@@ -1,0 +1,313 @@
+{
+  "date_india": "2026-12-10",
+  "project": "firmware/balanced_replay_v1",
+  "model": "balanced160",
+  "seed": 20261122,
+  "model_sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8",
+  "feature_header_sha256": "7d7fb4106f2a795d5e0a05716b81aaa39181cb0165850ea7c7214b838480793b",
+  "fixture_selection": "For each activity: first trial from original November 12 P01, original November 12 P02, and inspected S02 P01; use its middle valid window without selecting by predicted correctness",
+  "cases": [
+    {
+      "case": 0,
+      "dataset": "development",
+      "trial_id": "20261112_142752_P01_standing_R03_b222fd9a",
+      "recorded_label": "standing",
+      "recorded_class": 0,
+      "window_start_s": 9.0,
+      "expected_class": 0,
+      "expected_label": "standing",
+      "expected_probabilities": [
+        0.9788269400596619,
+        0.009850834496319294,
+        0.009130632504820824,
+        0.0015996894799172878,
+        0.0005917826201766729
+      ],
+      "source_window_sha256": "5a00084fd96340c790d8ce66fa1bc3cb064ef47520949b242117c770db999621"
+    },
+    {
+      "case": 1,
+      "dataset": "development",
+      "trial_id": "20261112_143124_P01_walking_in_place_R03_61a5bef9",
+      "recorded_label": "walking_in_place",
+      "recorded_class": 1,
+      "window_start_s": 9.0,
+      "expected_class": 1,
+      "expected_label": "walking_in_place",
+      "expected_probabilities": [
+        0.23748940229415894,
+        0.5611724257469177,
+        0.020667195320129395,
+        0.17986814677715302,
+        0.0008028314332477748
+      ],
+      "source_window_sha256": "dc2995eb1dfecbc503c2e2d33b08d90b9d4732b5ca62b606a5778a6266b09eda"
+    },
+    {
+      "case": 2,
+      "dataset": "development",
+      "trial_id": "20261112_143519_P01_arm_raises_R03_72787502",
+      "recorded_label": "arm_raises",
+      "recorded_class": 2,
+      "window_start_s": 9.0,
+      "expected_class": 2,
+      "expected_label": "arm_raises",
+      "expected_probabilities": [
+        0.02896127477288246,
+        0.005612005013972521,
+        0.9134193658828735,
+        0.05121658742427826,
+        0.000790771096944809
+      ],
+      "source_window_sha256": "088764011d144876e2084abf8b1e564d82c77f430d80b609ee78817fbc627f08"
+    },
+    {
+      "case": 3,
+      "dataset": "development",
+      "trial_id": "20261112_143910_P01_torso_bends_R03_8abc8e4e",
+      "recorded_label": "torso_bends",
+      "recorded_class": 3,
+      "window_start_s": 9.0,
+      "expected_class": 3,
+      "expected_label": "torso_bends",
+      "expected_probabilities": [
+        0.002892552874982357,
+        0.04529782757163048,
+        0.2657569348812103,
+        0.6845493912696838,
+        0.0015033402014523745
+      ],
+      "source_window_sha256": "687514b8be104013cbe8fc091a78f759e7e9a3b4d828be4eba5afa427ca073d2"
+    },
+    {
+      "case": 4,
+      "dataset": "development",
+      "trial_id": "20261112_144303_P01_background_R03_3bc4fd78",
+      "recorded_label": "background",
+      "recorded_class": 4,
+      "window_start_s": 9.0,
+      "expected_class": 4,
+      "expected_label": "background",
+      "expected_probabilities": [
+        0.005531141068786383,
+        1.2622688700503204e-05,
+        0.0016664151335135102,
+        1.606729711056687e-05,
+        0.9927738308906555
+      ],
+      "source_window_sha256": "22b3a8673b01c8eea579e31a896fde91bb61b1c80633e580f8c333e1d9093dab"
+    },
+    {
+      "case": 5,
+      "dataset": "development",
+      "trial_id": "20261112_135352_P02_standing_R03_93f5465b",
+      "recorded_label": "standing",
+      "recorded_class": 0,
+      "window_start_s": 9.0,
+      "expected_class": 0,
+      "expected_label": "standing",
+      "expected_probabilities": [
+        0.5111873149871826,
+        0.09492219239473343,
+        0.022865647450089455,
+        0.369895339012146,
+        0.0011294789146631956
+      ],
+      "source_window_sha256": "ac911b1a25a262822cffc434f7cb09027cfc518d844637c263d06f3a45f4c107"
+    },
+    {
+      "case": 6,
+      "dataset": "development",
+      "trial_id": "20261112_135949_P02_walking_in_place_R03_ce7f4465",
+      "recorded_label": "walking_in_place",
+      "recorded_class": 1,
+      "window_start_s": 9.0,
+      "expected_class": 1,
+      "expected_label": "walking_in_place",
+      "expected_probabilities": [
+        0.032259631901979446,
+        0.7995582222938538,
+        0.05715995654463768,
+        0.11089407652616501,
+        0.00012803165009245276
+      ],
+      "source_window_sha256": "24281878d4c92a9bfa3110ffa20f2f6ab65479313344fb372aa36bb4f300b3df"
+    },
+    {
+      "case": 7,
+      "dataset": "development",
+      "trial_id": "20261112_140620_P02_arm_raises_R03_36e1d120",
+      "recorded_label": "arm_raises",
+      "recorded_class": 2,
+      "window_start_s": 9.0,
+      "expected_class": 2,
+      "expected_label": "arm_raises",
+      "expected_probabilities": [
+        0.3770373463630676,
+        0.043502602726221085,
+        0.5149743556976318,
+        0.0527447871863842,
+        0.011741038411855698
+      ],
+      "source_window_sha256": "ffcf671828ae8865963ef133accf1d5fec3b123b79f334dfc66307b7d6bf2546"
+    },
+    {
+      "case": 8,
+      "dataset": "development",
+      "trial_id": "20261112_141315_P02_torso_bends_R03_5bd89643",
+      "recorded_label": "torso_bends",
+      "recorded_class": 3,
+      "window_start_s": 9.0,
+      "expected_class": 3,
+      "expected_label": "torso_bends",
+      "expected_probabilities": [
+        0.3012535572052002,
+        0.13862289488315582,
+        0.002082632854580879,
+        0.5579384565353394,
+        0.00010242620192002505
+      ],
+      "source_window_sha256": "583ab81ba5274499a0502f40dc6006d8833ca4b43c62ecc57d7e2f86d7ce4dd5"
+    },
+    {
+      "case": 9,
+      "dataset": "development",
+      "trial_id": "20261112_141825_P02_background_R03_15ae4430",
+      "recorded_label": "background",
+      "recorded_class": 4,
+      "window_start_s": 9.0,
+      "expected_class": 4,
+      "expected_label": "background",
+      "expected_probabilities": [
+        0.014038169756531715,
+        2.8197435312904418e-05,
+        0.0034458967857062817,
+        4.0956190787255764e-05,
+        0.9824467897415161
+      ],
+      "source_window_sha256": "59f5c37c4f9bf0fa7a480bd998efce4c52fa6b3f3672111d2b5552f9a3f537b6"
+    },
+    {
+      "case": 10,
+      "dataset": "S02_inspected",
+      "trial_id": "20261129_001412_S02_P01_standing_R01_a7ad0ddb",
+      "recorded_label": "standing",
+      "recorded_class": 0,
+      "window_start_s": 8.0,
+      "expected_class": 0,
+      "expected_label": "standing",
+      "expected_probabilities": [
+        0.9992082118988037,
+        2.2043771252810984e-07,
+        0.00024004984879866242,
+        9.192297767413038e-08,
+        0.000551435339730233
+      ],
+      "source_window_sha256": "5396c0ae3e485c1696d18b957866a0e2353737565aadf5848ccbb6230eb1d111"
+    },
+    {
+      "case": 11,
+      "dataset": "S02_inspected",
+      "trial_id": "20261129_001730_S02_P01_walking_in_place_R01_0a04943b",
+      "recorded_label": "walking_in_place",
+      "recorded_class": 1,
+      "window_start_s": 9.0,
+      "expected_class": 0,
+      "expected_label": "standing",
+      "expected_probabilities": [
+        0.4720327854156494,
+        0.3203115165233612,
+        0.19246704876422882,
+        0.014742087572813034,
+        0.00044660805724561214
+      ],
+      "source_window_sha256": "02fa9d407670804eb459624261e4abaf78c173f21bdaf3803fa884ce271639a8"
+    },
+    {
+      "case": 12,
+      "dataset": "S02_inspected",
+      "trial_id": "20261129_001511_S02_P01_arm_raises_R01_b803880a",
+      "recorded_label": "arm_raises",
+      "recorded_class": 2,
+      "window_start_s": 8.5,
+      "expected_class": 2,
+      "expected_label": "arm_raises",
+      "expected_probabilities": [
+        0.03643811494112015,
+        0.04869145154953003,
+        0.9097511172294617,
+        0.004476694390177727,
+        0.0006426419131457806
+      ],
+      "source_window_sha256": "9796a7c2a9a0fa5c43fe6e4d676e367d5de3f7183e747c979e5217dffb9c0d6a"
+    },
+    {
+      "case": 13,
+      "dataset": "S02_inspected",
+      "trial_id": "20261129_001820_S02_P01_torso_bends_R01_83184bcd",
+      "recorded_label": "torso_bends",
+      "recorded_class": 3,
+      "window_start_s": 7.5,
+      "expected_class": 3,
+      "expected_label": "torso_bends",
+      "expected_probabilities": [
+        0.021824713796377182,
+        0.22387845814228058,
+        0.05690048635005951,
+        0.6970456838607788,
+        0.000350660557160154
+      ],
+      "source_window_sha256": "dfc652797c8eacfd1f52f0fe47717d4146311ee79a9920c28d0a96e5a43eeec9"
+    },
+    {
+      "case": 14,
+      "dataset": "S02_inspected",
+      "trial_id": "20261129_001617_S02_P01_background_R01_58b780e7",
+      "recorded_label": "background",
+      "recorded_class": 4,
+      "window_start_s": 9.0,
+      "expected_class": 4,
+      "expected_label": "background",
+      "expected_probabilities": [
+        0.019506163895130157,
+        1.4989457213232527e-06,
+        0.00015773833729326725,
+        9.596692507329863e-07,
+        0.9803336262702942
+      ],
+      "source_window_sha256": "d81b43230de56ce03b5f476c4e61991f18010ab93bedf99e9ce104c11d62769f"
+    }
+  ],
+  "timing": {
+    "warmups_per_case": 5,
+    "runs_per_case": 100,
+    "stages": [
+      "statistics160_features",
+      "model_invoke",
+      "features_plus_invoke"
+    ],
+    "included": [
+      "160 statistics including 32 spectral ratios",
+      "training-only feature standardization",
+      "Micro Invoke"
+    ],
+    "excluded": [
+      "raw CSI capture",
+      "window wait",
+      "CSI resampling and original channel normalization",
+      "serial logging",
+      "agreement checks",
+      "power"
+    ],
+    "budget_us": 500000,
+    "budget_meaning": "Prepared-window processing compared with the existing 0.5-second window stride; not a final recognition acceptance criterion"
+  },
+  "scope": "Numerical replay, timing and memory only, not live accuracy or fresh validation",
+  "original_final_test_used": false,
+  "on_board_verified": true,
+  "build_directory_windows": "<build-directory>",
+  "board": "ESP32-S3-DevKitC-1-N8R8",
+  "flash_size_mb": 8,
+  "board_b_port": "<receiver-port>",
+  "verification_evidence": "results/device/screenshot_results.json"
+}

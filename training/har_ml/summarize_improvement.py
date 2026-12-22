@@ -1,0 +1,40 @@
+from pathlib import Path
+import json,hashlib,html,sys,statistics
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+B=Path(__file__).resolve().parent;R=B/'run_v2';OLD=B/'run_v1';D=B.parent/'deployment_work'
+r=json.loads((R/'development_results.json').read_text());old=json.loads((OLD/'development_results.json').read_text());exports=json.loads((R/'export_checks.json').read_text());plan=json.loads((R/'experiment_plan.json').read_text())
+labels=json.loads((OLD/'preprocessing_protocol.json').read_text())['labels']
+for name,h in plan['training_files'].items():assert hashlib.sha256((OLD/name).read_bytes()).hexdigest()==h
+allr={**{n:old[n] for n in ['cnn_tiny','cnn_small','random_forest','logistic_regression']},**r}
+primary=['cnn_tiny','cnn_meanmax','statistics_mlp','random_forest']
+rows=[]
+for n in primary:
+ v=allr[n];d=v['development'];rows.append({'model':n,'accuracy':d['accuracy'],'macro_f1':d['macro_f1'],'per_class_recall':{l:d['per_class'][l]['recall'] for l in labels},'trial_vote_accuracy':d['trial_majority_vote']['accuracy'],'parameters':v.get('parameters',v.get('parameter_count')),'tflite_bytes':exports.get(n,v.get('tflite',{})).get('bytes'),'role':'baseline reference' if n in old else 'primary seed, not best seed'})
+seeds={}
+for n in ['cnn_meanmax','statistics_mlp']:
+ vals=[r[k]['development']['accuracy'] for k in [n,n+'_seed20261123',n+'_seed20261124']]
+ seeds[n]={'seeds':[20261122,20261123,20261124],'accuracies':vals,'mean_accuracy':statistics.mean(vals),'minimum_accuracy':min(vals),'maximum_accuracy':max(vals),'sample_std':statistics.stdev(vals),'note':'Primary seed remains the candidate. These repeats do not assess new-date performance.'}
+summary={'status':'local_improvement_review_complete_windows_board_validation_pending','primary_seed_comparison':rows,'seed_variability':seeds,'selected_cnn':'cnn_meanmax','recommended_next_board_candidate':'statistics_mlp','recommendation_reason':'Better primary-seed development macro F1, minimum class recall and trial votes than the CNN candidates; simple portable non-FFT features and two Micro operators. Keep the CNN results and the stronger random-forest reference visible.','architecture_change':'statistics_mlp is a small dense neural network using 128 window statistics, not a CNN. The improved CNN remains available separately.','primary_seed_development_accuracy_gain_over_previous_cnn_percentage_points':100*(r['statistics_mlp']['development']['accuracy']-old['cnn_tiny']['development']['accuracy']),'final_test_evaluated':False,'acceptance_threshold_frozen':False,'limitations':['Repeated use of the same development set makes improvements exploratory.','540 overlapping development windows come from only 15 trials, 2 participants and one room.','The final collection date remains reserved and unread by this run.','Training repeats show variation: the statistics model ranges from 65.2% to 74.1%; one repeat has torso-bend recall below 0.50.','The random forest still has the best development window accuracy, 78.7%.','No claim of improved on-board speed, total live-system RAM, power or real-time accuracy.','Do not call host Micro arena bytes total system memory; raw-window storage and preprocessing also consume resources.'],'exports':exports,'source_file_hashes_verified_unchanged':plan['training_files'],'python':sys.version}
+(R/'review_summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+for n in ['cnn_tiny','cnn_meanmax','statistics_mlp']:
+ cm=np.array(allr[n]['development']['confusion_matrix']);fig,ax=plt.subplots(figsize=(7.3,5.8),layout='constrained')
+ ax.imshow(cm,cmap='Blues');names=[l.replace('_',' ') for l in labels]
+ ax.set(xticks=range(5),yticks=range(5),xticklabels=names,yticklabels=names,xlabel='Predicted activity',ylabel='Recorded activity',title=n+' — development windows')
+ plt.setp(ax.get_xticklabels(),rotation=30,ha='right')
+ for i in range(5):
+  for j in range(5):ax.text(j,i,str(cm[i,j]),ha='center',va='center',color='white' if cm[i,j]>cm.max()/2 else 'black')
+ fig.savefig(R/(n+'_confusion.png'),dpi=160);plt.close(fig)
+head='''<!doctype html><html><meta charset="utf-8"><title>HAR model review — November 27</title><style>body{font:16px/1.5 Arial;max-width:1050px;margin:35px auto;padding:0 20px;color:#222}table{border-collapse:collapse;width:100%;margin:15px 0}td,th{border:1px solid #bbb;padding:8px;text-align:left}th{background:#eee}img{max-width:100%}</style><h1>HAR model review — November 27, 2026</h1>'''
+text=head+'''<p>The local model review is complete. The next board candidate is a small statistics-based neural network. It is an alternative to the CNN, not a renamed CNN. The previous working board firmware has been kept.</p><h2>Data used</h2><p>Training: 1,075 windows from 30 trials. Development: 540 windows from 15 separate trials. The original 200 × 32 window preparation and training-only channel scaling stay fixed. November 16 final-test data was not opened or evaluated.</p><h2>What the errors showed</h2><p>The previous CNN confused arm raises with torso bends on 61 of 108 development arm-raise windows. It also confused walking with arm raises on 40 windows. Background was much easier. Stronger feature-based baselines suggested that summaries of movement were useful. Three CNN variants and one statistics model were compared using a fixed plan. The chosen CNN and statistics alternative were each repeated using two additional fixed seeds. No best-seed model was selected.</p><h2>Primary-seed results</h2><table><tr><th>Model</th><th>Window accuracy</th><th>Macro F1</th><th>Trial-vote accuracy</th><th>Parameters</th><th>TFLite bytes</th></tr>'''
+for v in rows:text+=f'<tr><td>{v["model"]}</td><td>{v["accuracy"]:.1%}</td><td>{v["macro_f1"]:.3f}</td><td>{v["trial_vote_accuracy"]:.1%}</td><td>{v["parameters"] or "—"}</td><td>{v["tflite_bytes"] or "—"}</td></tr>'
+text+='</table><p>The improved CNN uses average and maximum temporal pooling. The alternative uses the mean, population standard deviation, mean absolute successive difference, and range for each of 32 channels. Its 128 feature scalers are fitted only on training windows. It has two hidden dense layers (32 and 16 units), followed by five output probabilities. No FFT or final-test calibration is used.</p><h2>Per-activity recall</h2><table><tr><th>Model</th>'+''.join('<th>'+l.replace('_',' ')+'</th>' for l in labels)+'</tr>'
+for v in rows:text+='<tr><td>'+v['model']+'</td>'+''.join(f'<td>{v["per_class_recall"][l]:.1%}</td>' for l in labels)+'</tr>'
+text+='</table><h2>Training variation</h2><table><tr><th>Model</th><th>Primary seed</th><th>Repeat 1</th><th>Repeat 2</th></tr>'
+for n,v in seeds.items():text+='<tr><td>'+n+'</td>'+''.join(f'<td>{s:.1%}</td>' for s in v['accuracies'])+'</tr>'
+text+='</table><p>The primary seed is retained for deployment checks. The spread across seeds means the gains are not yet a reliable claim about new users or a new date.</p><h2>Export checks</h2><p>Both exports matched Keras predictions on all 540 development windows. Both also passed two full passes in the real Micro runtime with a 64 KiB arena on the Mac. The statistics C++ feature code was included in that comparison. Host Micro arena use was 54,272 bytes for the improved CNN and 1,904 bytes for the statistics MLP. These are host tensor-arena measurements only, not ESP32 or total live-system memory. The statistics board package additionally passed three passes over the 15 embedded development cases.</p><h2>Limits and next step</h2><ul>'+''.join('<li>'+html.escape(l)+'</li>' for l in summary['limitations'])+'</ul><p>Build and test the separate statistics replay package on board B. Keep final-test evaluation for a later frozen model and evaluation plan. Live capture, preprocessing timing and power checks remain unfinished.</p>'
+for n in ['cnn_tiny','cnn_meanmax','statistics_mlp']:text+='<h2>'+n+'</h2><img src="'+n+'_confusion.png" alt="Development confusion matrix">'
+text+='</html>';(R/'review.html').write_text(text)
+print(json.dumps({'comparison':rows,'repeat_ranges':seeds,'report':str(R/'review.html')},indent=2))

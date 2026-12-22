@@ -1,0 +1,577 @@
+{
+  "date_india": "2026-12-10",
+  "training_runs_completed": 6,
+  "summary": {
+    "balanced128": {
+      "mean_accuracy": 0.7166666666666667,
+      "mean_macro_f1": 0.7099317478845514,
+      "mean_minimum_class_recall": 0.5277777777777778,
+      "mean_class_recall": {
+        "standing": 0.6913580246913581,
+        "walking_in_place": 0.601851851851852,
+        "arm_raises": 0.7037037037037037,
+        "torso_bends": 0.6049382716049383,
+        "background": 0.9814814814814815
+      },
+      "mean_participant_activity_accuracy": {
+        "P01": 0.6817129629629629,
+        "P02": 0.5879629629629629
+      },
+      "mean_participant_class_recall": {
+        "P01": {
+          "standing": 0.7731481481481483,
+          "walking_in_place": 0.611111111111111,
+          "arm_raises": 0.601851851851852,
+          "torso_bends": 0.7407407407407408
+        },
+        "P02": {
+          "standing": 0.5277777777777778,
+          "walking_in_place": 0.5833333333333334,
+          "arm_raises": 0.9074074074074074,
+          "torso_bends": 0.3333333333333333
+        }
+      },
+      "mean_trial_vote_accuracy": 0.9111111111111111,
+      "seed_accuracies": [
+        0.7148148148148148,
+        0.7888888888888889,
+        0.6462962962962963
+      ],
+      "seed_macro_f1": [
+        0.709440214325714,
+        0.7860475435603315,
+        0.6343074857676089
+      ]
+    },
+    "balanced160": {
+      "mean_accuracy": 0.7623456790123457,
+      "mean_macro_f1": 0.7588325188926794,
+      "mean_minimum_class_recall": 0.6574074074074074,
+      "mean_class_recall": {
+        "standing": 0.70679012345679,
+        "walking_in_place": 0.7345679012345679,
+        "arm_raises": 0.7098765432098766,
+        "torso_bends": 0.6666666666666666,
+        "background": 0.9938271604938271
+      },
+      "mean_participant_activity_accuracy": {
+        "P01": 0.7129629629629629,
+        "P02": 0.6875
+      },
+      "mean_participant_class_recall": {
+        "P01": {
+          "standing": 0.7824074074074074,
+          "walking_in_place": 0.7129629629629631,
+          "arm_raises": 0.5833333333333334,
+          "torso_bends": 0.7731481481481483
+        },
+        "P02": {
+          "standing": 0.5555555555555556,
+          "walking_in_place": 0.7777777777777778,
+          "arm_raises": 0.9629629629629629,
+          "torso_bends": 0.45370370370370366
+        }
+      },
+      "mean_trial_vote_accuracy": 0.9333333333333332,
+      "seed_accuracies": [
+        0.7796296296296297,
+        0.7796296296296297,
+        0.7277777777777777
+      ],
+      "seed_macro_f1": [
+        0.7769160176803261,
+        0.7768450417588827,
+        0.7227364972388294
+      ]
+    },
+    "original128": {
+      "mean_accuracy": 0.7030864197530864,
+      "mean_macro_f1": 0.6946699648042,
+      "mean_minimum_class_recall": 0.5030864197530864,
+      "mean_class_recall": {
+        "standing": 0.75,
+        "walking_in_place": 0.6574074074074074,
+        "arm_raises": 0.611111111111111,
+        "torso_bends": 0.5030864197530864,
+        "background": 0.9938271604938271
+      },
+      "mean_participant_activity_accuracy": {
+        "P01": 0.6851851851851851,
+        "P02": 0.5208333333333334
+      },
+      "mean_participant_class_recall": {
+        "P01": {
+          "standing": 0.7685185185185185,
+          "walking_in_place": 0.7129629629629629,
+          "arm_raises": 0.5277777777777778,
+          "torso_bends": 0.7314814814814815
+        },
+        "P02": {
+          "standing": 0.7129629629629629,
+          "walking_in_place": 0.5462962962962964,
+          "arm_raises": 0.7777777777777778,
+          "torso_bends": 0.0462962962962963
+        }
+      },
+      "mean_trial_vote_accuracy": 0.8666666666666667,
+      "seed_accuracies": [
+        0.7407407407407407,
+        0.7166666666666667,
+        0.6518518518518519
+      ],
+      "seed_macro_f1": [
+        0.734795638766043,
+        0.7108293159380116,
+        0.6383849397085457
+      ]
+    },
+    "refreshed128": {
+      "mean_accuracy": 0.6753086419753087,
+      "mean_macro_f1": 0.6664290086731718,
+      "mean_minimum_class_recall": 0.4444444444444444,
+      "mean_class_recall": {
+        "standing": 0.6234567901234568,
+        "walking_in_place": 0.5524691358024691,
+        "arm_raises": 0.6604938271604938,
+        "torso_bends": 0.5648148148148149,
+        "background": 0.9753086419753086
+      },
+      "mean_participant_activity_accuracy": {
+        "P01": 0.6377314814814815,
+        "P02": 0.5254629629629629
+      },
+      "mean_participant_class_recall": {
+        "P01": {
+          "standing": 0.7546296296296297,
+          "walking_in_place": 0.5185185185185185,
+          "arm_raises": 0.5601851851851852,
+          "torso_bends": 0.7175925925925926
+        },
+        "P02": {
+          "standing": 0.36111111111111116,
+          "walking_in_place": 0.6203703703703703,
+          "arm_raises": 0.8611111111111112,
+          "torso_bends": 0.25925925925925924
+        }
+      },
+      "mean_trial_vote_accuracy": 0.8444444444444444,
+      "seed_accuracies": [
+        0.6851851851851852,
+        0.7,
+        0.6407407407407407
+      ],
+      "seed_macro_f1": [
+        0.6784498392978011,
+        0.6933455793899991,
+        0.6274916073317153
+      ]
+    }
+  },
+  "ranking": [
+    "balanced160",
+    "balanced128"
+  ],
+  "selected_candidate": "balanced160",
+  "primary_seed": 20261122,
+  "selected_candidate_meets_gate": true,
+  "S02_descriptive_only": {
+    "accuracy": 0.8336448598130841,
+    "macro_f1": 0.8190271825315328,
+    "balanced_accuracy": 0.8369418869418869,
+    "confusion_matrix": [
+      [
+        91,
+        8,
+        3,
+        2,
+        0
+      ],
+      [
+        20,
+        45,
+        16,
+        30,
+        0
+      ],
+      [
+        2,
+        3,
+        99,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        3,
+        100,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        111
+      ]
+    ],
+    "per_class": {
+      "standing": {
+        "precision": 0.8053097345132744,
+        "recall": 0.875,
+        "f1-score": 0.8387096774193549,
+        "support": 104.0
+      },
+      "walking_in_place": {
+        "precision": 0.7758620689655172,
+        "recall": 0.40540540540540543,
+        "f1-score": 0.5325443786982249,
+        "support": 111.0
+      },
+      "arm_raises": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9519230769230769,
+        "f1-score": 0.88,
+        "support": 104.0
+      },
+      "torso_bends": {
+        "precision": 0.7575757575757576,
+        "recall": 0.9523809523809523,
+        "f1-score": 0.8438818565400844,
+        "support": 105.0
+      },
+      "background": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 111.0
+      },
+      "accuracy": 0.8336448598130841,
+      "macro avg": {
+        "precision": 0.8313858758472735,
+        "recall": 0.8369418869418869,
+        "f1-score": 0.8190271825315328,
+        "support": 535.0
+      },
+      "weighted avg": {
+        "precision": 0.8327275994035824,
+        "recall": 0.8336448598130841,
+        "f1-score": 0.817693135371635,
+        "support": 535.0
+      }
+    },
+    "trial_majority_vote": {
+      "accuracy": 0.9333333333333333,
+      "macro_f1": 0.9314285714285713,
+      "balanced_accuracy": 0.9333333333333332,
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "per_class": {
+        "standing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "walking_in_place": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 3.0
+        },
+        "arm_raises": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "torso_bends": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 3.0
+        },
+        "background": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 3.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.95,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9314285714285713,
+          "support": 15.0
+        },
+        "weighted avg": {
+          "precision": 0.95,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9314285714285714,
+          "support": 15.0
+        }
+      }
+    },
+    "trial_predictions": [
+      {
+        "trial_id": "20261129_001412_S02_P01_standing_R01_a7ad0ddb",
+        "true": 0,
+        "predicted": 0,
+        "window_count": 33
+      },
+      {
+        "trial_id": "20261129_001511_S02_P01_arm_raises_R01_b803880a",
+        "true": 2,
+        "predicted": 2,
+        "window_count": 34
+      },
+      {
+        "trial_id": "20261129_001617_S02_P01_background_R01_58b780e7",
+        "true": 4,
+        "predicted": 4,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_001730_S02_P01_walking_in_place_R01_0a04943b",
+        "true": 1,
+        "predicted": 1,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_001820_S02_P01_torso_bends_R01_83184bcd",
+        "true": 3,
+        "predicted": 3,
+        "window_count": 31
+      },
+      {
+        "trial_id": "20261129_001926_S02_P01_walking_in_place_R02_7590cb36",
+        "true": 1,
+        "predicted": 3,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002019_S02_P01_torso_bends_R02_6703f0b5",
+        "true": 3,
+        "predicted": 3,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002117_S02_P01_background_R02_c5ebb068",
+        "true": 4,
+        "predicted": 4,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002214_S02_P01_standing_R02_382cdea2",
+        "true": 0,
+        "predicted": 0,
+        "window_count": 34
+      },
+      {
+        "trial_id": "20261129_002311_S02_P01_arm_raises_R02_64576e4f",
+        "true": 2,
+        "predicted": 2,
+        "window_count": 33
+      },
+      {
+        "trial_id": "20261129_002404_S02_P01_walking_in_place_R03_1809eec8",
+        "true": 1,
+        "predicted": 1,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002507_S02_P01_standing_R03_e15d11b3",
+        "true": 0,
+        "predicted": 0,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002621_S02_P01_torso_bends_R03_e25b1b4c",
+        "true": 3,
+        "predicted": 3,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002726_S02_P01_background_R03_fdc6feba",
+        "true": 4,
+        "predicted": 4,
+        "window_count": 37
+      },
+      {
+        "trial_id": "20261129_002843_S02_P01_arm_raises_R03_b50998a3",
+        "true": 2,
+        "predicted": 2,
+        "window_count": 37
+      }
+    ],
+    "by_collection_block": {
+      "2026-11-29_P01": {
+        "accuracy": 0.8336448598130841,
+        "macro_f1": 0.8190271825315328,
+        "balanced_accuracy": 0.8369418869418869,
+        "confusion_matrix": [
+          [
+            91,
+            8,
+            3,
+            2,
+            0
+          ],
+          [
+            20,
+            45,
+            16,
+            30,
+            0
+          ],
+          [
+            2,
+            3,
+            99,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            3,
+            100,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            111
+          ]
+        ],
+        "per_class": {
+          "standing": {
+            "precision": 0.8053097345132744,
+            "recall": 0.875,
+            "f1-score": 0.8387096774193549,
+            "support": 104.0
+          },
+          "walking_in_place": {
+            "precision": 0.7758620689655172,
+            "recall": 0.40540540540540543,
+            "f1-score": 0.5325443786982249,
+            "support": 111.0
+          },
+          "arm_raises": {
+            "precision": 0.8181818181818182,
+            "recall": 0.9519230769230769,
+            "f1-score": 0.88,
+            "support": 104.0
+          },
+          "torso_bends": {
+            "precision": 0.7575757575757576,
+            "recall": 0.9523809523809523,
+            "f1-score": 0.8438818565400844,
+            "support": 105.0
+          },
+          "background": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 111.0
+          },
+          "accuracy": 0.8336448598130841,
+          "macro avg": {
+            "precision": 0.8313858758472735,
+            "recall": 0.8369418869418869,
+            "f1-score": 0.8190271825315328,
+            "support": 535.0
+          },
+          "weighted avg": {
+            "precision": 0.8327275994035824,
+            "recall": 0.8336448598130841,
+            "f1-score": 0.817693135371635,
+            "support": 535.0
+          }
+        }
+      }
+    }
+  },
+  "fresh_validation_done": false,
+  "original_final_test_accessed": false,
+  "dropbox_model_changed": false,
+  "board_uploaded": false,
+  "export": {
+    "exported": true,
+    "model_bytes": 25300,
+    "sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8",
+    "checks": [
+      {
+        "dataset": "development",
+        "windows": 540,
+        "maximum_probability_difference": 4.76837158203125e-07,
+        "all_predictions_match": true
+      },
+      {
+        "dataset": "S02_inspected_replay",
+        "windows": 535,
+        "maximum_probability_difference": 5.066394805908203e-07,
+        "all_predictions_match": true
+      }
+    ],
+    "input_shape": [
+      1,
+      160
+    ],
+    "on_board_verified": false,
+    "micro_runtime_verified": true
+  },
+  "decision": "Keep balanced160 primary seed 20261122 as a local candidate; C++ features and Micro host checks passed. Next prepare an isolated board replay and measure device timing/memory before fresh validation. No shared model replacement.",
+  "limitations": [
+    "Development set is reused for stopping and candidate selection",
+    "S02 influenced the experiment plan and is no longer untouched validation",
+    "Overlapping windows are correlated",
+    "S01 and S02 include P01 only",
+    "Board timing, memory, and new model live performance have not been measured"
+  ],
+  "micro_verification": {
+    "status": "passed",
+    "host_cases": 1075,
+    "passes": 2,
+    "maximum_probability_difference": 9.53674316e-07,
+    "maximum_scaled_feature_difference": 3.69548798e-06,
+    "on_board_verified": false
+  }
+}

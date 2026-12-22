@@ -1,0 +1,113 @@
+{
+  "status": "Signal check completed with stable processing during capture",
+  "source_log": "live_signal_20261210_014247.log",
+  "source_sha256": "17e2dd829c4f2f10245779294b99fa4c3978411fda16b84db21228aa7c737234",
+  "windows_local_start": "2026-12-10T01:42:47.900043",
+  "requested_seconds": 35,
+  "model_identity_matches": true,
+  "complete_prediction_lines": 70,
+  "predicted_labels": {
+    "background": 70
+  },
+  "continuous_prediction_sequence": true,
+  "window_stride_us": 500000,
+  "health_messages": 18,
+  "health_first": {
+    "model_sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8",
+    "state": "collecting",
+    "received": "93792",
+    "filtered": "61477",
+    "queued": "32315",
+    "queue_drops": "0",
+    "backlog": "1",
+    "prepared": "32298",
+    "invalid": "0",
+    "predictions": "686",
+    "skipped": "0",
+    "resets": "16",
+    "stale_drops": "16",
+    "frame_prepare_mean_us": "65.30",
+    "frame_prepare_max_us": "1035",
+    "heap_free": "106232"
+  },
+  "health_last": {
+    "model_sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8",
+    "state": "collecting",
+    "received": "102677",
+    "filtered": "67281",
+    "queued": "35396",
+    "queue_drops": "0",
+    "backlog": "0",
+    "prepared": "35380",
+    "invalid": "0",
+    "predictions": "754",
+    "skipped": "0",
+    "resets": "16",
+    "stale_drops": "16",
+    "frame_prepare_mean_us": "65.33",
+    "frame_prepare_max_us": "1035",
+    "heap_free": "106232"
+  },
+  "health_deltas": {
+    "queue_drops": 0,
+    "invalid": 0,
+    "skipped": 0,
+    "resets": 0,
+    "stale_drops": 0,
+    "heap_free": 0
+  },
+  "metrics": {
+    "probability": {
+      "min": 0.94624,
+      "mean": 0.9836643,
+      "max": 0.993864
+    },
+    "records": {
+      "min": 175.0,
+      "mean": 180.5142857142857,
+      "max": 184.0
+    },
+    "missing_fraction": {
+      "min": 0.0,
+      "mean": 0.007916171428571428,
+      "max": 0.027027
+    },
+    "max_gap_us": {
+      "min": 27607.0,
+      "mean": 47686.42857142857,
+      "max": 82221.0
+    },
+    "resample_us": {
+      "min": 18741.0,
+      "mean": 19287.52857142857,
+      "max": 20000.0
+    },
+    "features_us": {
+      "min": 186572.0,
+      "mean": 188042.98571428572,
+      "max": 189986.0
+    },
+    "invoke_us": {
+      "min": 1783.0,
+      "mean": 1894.3285714285714,
+      "max": 2349.0
+    },
+    "window_compute_us": {
+      "min": 207942.0,
+      "mean": 209224.84285714285,
+      "max": 211070.0
+    },
+    "age_us": {
+      "min": 208141.0,
+      "mean": 209445.94285714286,
+      "max": 211274.0
+    }
+  },
+  "errors_skips_resets_in_log": [],
+  "existing_reset_and_stale_drop_counts": 16,
+  "existing_counter_note": "These counters were already 16 at the first health message and did not increase within this capture; earlier events are outside the supplied signal log",
+  "partial_first_line": "Capture attached to running stream; incomplete opening prediction excluded",
+  "scope": "Empty-area engineering signal check; does not establish fresh activity accuracy",
+  "fresh_validation_done": false,
+  "final_test_used": false
+}

@@ -1,0 +1,26 @@
+{
+  "all_protected_files_unchanged": true,
+  "six_runs_completed": true,
+  "all_six_models_reload_exactly": true,
+  "selection_frozen_before_S02_predictions": true,
+  "S02_not_used_to_fit_or_rank": true,
+  "original_final_test_accessed": false,
+  "dropbox_writes": false,
+  "board_uploaded": false,
+  "input_checks_sha256": "8c4b44ff8c5b102060bf5f9410e0ec43be9cdb0254e919aa3f329b55c1df8f9e",
+  "selection_freeze_sha256": "652c853141fecf3dacaf9296b1aa9c2a22c770a69c98d4b059ea0dd7f9006395",
+  "artifacts": {
+    "review_summary.json": "3f9ecd76e6c9b47b1e4a6baa7430f1018e82affc8e0b91a8d18d04e5214561e0",
+    "comparison.csv": "5cc9ba729efd3649218d53e05f7f5693e135bca316860a3f73a9c21e820beb35",
+    "export_checks.json": "0f928e479b572b010a1106fd179822734b3e599d8885c6b545ec56007efcb645",
+    "selected_S02_results.json": "206fa21e3feba99f4dbc55cde9325bacd66dc6e6114a6b3267dc887647b96e1e",
+    "review.html": "74cc883143e0816efb942dcc588df6804dc6ef32ccb65874483bb4bcbea679f1",
+    "micro_verification.json": "75d150a2e77437d3f61dc3e800f84b0f76b94d9eebf9587738c232f3c2e9e253",
+    "source_revision.json": "688ab601d49670625752668dc3825bb0864869d3bb154426cd97ecfa1f36ed17",
+    "independent_audit.json": "2d360a81c1d1bdc2b378451a3a89a131a4a9e0b73a6f617a30799a778a590e17"
+  },
+  "cpp_features_and_micro_host_checks_passed": true,
+  "independent_metrics_audit_passed": true,
+  "source_revision_recorded": true,
+  "on_board_verified": false
+}

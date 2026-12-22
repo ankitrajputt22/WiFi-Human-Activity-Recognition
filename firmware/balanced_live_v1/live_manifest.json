@@ -1,0 +1,76 @@
+{
+  "version": "balanced_live_v1",
+  "model": "balanced160",
+  "model_sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8",
+  "labels": [
+    "standing",
+    "walking_in_place",
+    "arm_raises",
+    "torso_bends",
+    "background"
+  ],
+  "input_window": [
+    200,
+    32
+  ],
+  "model_input": [
+    1,
+    160
+  ],
+  "uart_baud": 115200,
+  "target": "esp32s3",
+  "radio": {
+    "channel": 11,
+    "bandwidth": "HT40",
+    "secondary_channel": "below",
+    "sender_mac": "1a:00:00:00:00:00",
+    "receiver_mac": "1a:00:00:00:00:00",
+    "raw_bytes": 384,
+    "source_count_payload_offset": 15,
+    "minimum_payload_bytes": 19,
+    "driver_ltf_merge": true,
+    "driver_channel_filter": true,
+    "power_save": false,
+    "manual_gain_compensation": false
+  },
+  "window": {
+    "duration_us": 2000000,
+    "step_us": 500000,
+    "resampled_rate_hz": 100,
+    "minimum_received_records": 100,
+    "maximum_gap_us": 200000,
+    "maximum_missing_sequence_fraction": 0.2,
+    "capacity_frames": 256,
+    "selection": "same fixed HT-LTF complex pair indices and training-only channel/feature normalization as offline model"
+  },
+  "streaming": {
+    "callback": "copy validated packets into zero-wait queue; process in main task",
+    "queue_depth": 64,
+    "maximum_packet_age_us": 250000,
+    "silence_reset_us": 1000000,
+    "counter_timestamp_discontinuity": "clear buffered windows and start a new epoch",
+    "bad_window": "skip prediction; do not force a class"
+  },
+  "arena_reserved_bytes": 65536,
+  "board_validation": "See results/device: original saved board replay and empty-area live signal checks",
+  "performance": "Original saved live mean 209224.84 us and maximum 211070 us; excludes two-second window acquisition",
+  "final_test_used": false,
+  "diagnostics": {
+    "enabled": false,
+    "optional_format": "HAR_LIVE_FEATURE count=160 base64_le_f32",
+    "reason": "Avoid UART diagnostic overhead during first live signal checks"
+  },
+  "flash_size_mb": 8,
+  "cpu_mhz": 160,
+  "scope": "Engineering live checks; fresh validation and reserved final test not yet performed",
+  "signal_check": {
+    "command": "python live_check.py --port RECEIVER_PORT --seconds 35",
+    "duration_seconds": 35,
+    "start": "First matching model health message",
+    "firmware_wait_timeout_seconds": 15,
+    "activity": "Empty area with sender A powered",
+    "completion": "CAPTURE_COMPLETE; no beep required",
+    "output": "live_signal_<Windows local timestamp>.log in this project folder",
+    "interpretation": "Signal and runtime check; not a fresh activity accuracy evaluation"
+  }
+}

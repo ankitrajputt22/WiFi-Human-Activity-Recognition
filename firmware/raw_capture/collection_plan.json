@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "purpose": "New raw CSI development data for diagnosing and improving P01 live recognition",
+  "sessions": {
+    "S01": {
+      "role": "training_addition",
+      "seed": 2026112801,
+      "participant": "P01",
+      "trials": [
+        {
+          "activity": "background",
+          "repetition": 1
+        },
+        {
+          "activity": "torso_bends",
+          "repetition": 1
+        },
+        {
+          "activity": "arm_raises",
+          "repetition": 1
+        },
+        {
+          "activity": "walking_in_place",
+          "repetition": 1
+        },
+        {
+          "activity": "standing",
+          "repetition": 1
+        },
+        {
+          "activity": "background",
+          "repetition": 2
+        },
+        {
+          "activity": "arm_raises",
+          "repetition": 2
+        },
+        {
+          "activity": "standing",
+          "repetition": 2
+        },
+        {
+          "activity": "torso_bends",
+          "repetition": 2
+        },
+        {
+          "activity": "walking_in_place",
+          "repetition": 2
+        },
+        {
+          "activity": "background",
+          "repetition": 3
+        },
+        {
+          "activity": "torso_bends",
+          "repetition": 3
+        },
+        {
+          "activity": "walking_in_place",
+          "repetition": 3
+        },
+        {
+          "activity": "standing",
+          "repetition": 3
+        },
+        {
+          "activity": "arm_raises",
+          "repetition": 3
+        }
+      ]
+    },
+    "S02": {
+      "role": "new_validation_session",
+      "seed": 2026112802,
+      "participant": "P01",
+      "trials": [
+        {
+          "activity": "standing",
+          "repetition": 1
+        },
+        {
+          "activity": "arm_raises",
+          "repetition": 1
+        },
+        {
+          "activity": "background",
+          "repetition": 1
+        },
+        {
+          "activity": "walking_in_place",
+          "repetition": 1
+        },
+        {
+          "activity": "torso_bends",
+          "repetition": 1
+        },
+        {
+          "activity": "walking_in_place",
+          "repetition": 2
+        },
+        {
+          "activity": "torso_bends",
+          "repetition": 2
+        },
+        {
+          "activity": "background",
+          "repetition": 2
+        },
+        {
+          "activity": "standing",
+          "repetition": 2
+        },
+        {
+          "activity": "arm_raises",
+          "repetition": 2
+        },
+        {
+          "activity": "walking_in_place",
+          "repetition": 3
+        },
+        {
+          "activity": "standing",
+          "repetition": 3
+        },
+        {
+          "activity": "torso_bends",
+          "repetition": 3
+        },
+        {
+          "activity": "background",
+          "repetition": 3
+        },
+        {
+          "activity": "arm_raises",
+          "repetition": 3
+        }
+      ]
+    }
+  },
+  "duration_s": 20,
+  "same_layout": true,
+  "session_dates": "S02 must use a later Windows local collection date than S01; enforced by recorder.",
+  "labels": [
+    "standing",
+    "walking_in_place",
+    "arm_raises",
+    "torso_bends",
+    "background"
+  ],
+  "sender": "A, existing sender firmware, channel 11 HT40",
+  "receiver": "B on COM4, exact checked CSI_RAW_V1 source, UART 2000000",
+  "capture_source_sha256": "4cb0376afcfa4dd867b673e638f5f93ad047e85ee7c102aeb2bbeffbf026232a",
+  "storage": "recordings/development_refresh, separate from original pilot",
+  "quality_policy": "Same checked raw-v1 analyzer as original recordings; only accepted trials fill planned slots; preserve all attempts.",
+  "split_policy": "Use S01 as additional training only. Freeze model choices using existing development data before evaluating S02; do not tune and then call S02 untouched validation. Original November 16 final test remains reserved.",
+  "scope": "P01 calibration/development; no claim of improved generalization to unseen participants. Original P02 development results must still be reported.",
+  "physical_work_required": "P01 performs the four activities and leaves the sensing area for background. Remote operator confirms readiness before each trial."
+}

@@ -1,0 +1,8 @@
+# Unpinned portable starting environment; original training snapshot is archived separately
+numpy
+scipy
+scikit-learn
+matplotlib
+joblib
+tensorflow
+pyserial

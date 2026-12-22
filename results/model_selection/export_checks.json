@@ -1,0 +1,25 @@
+{
+  "exported": true,
+  "model_bytes": 25300,
+  "sha256": "f23455312babc6bc0ba64472305ba46059e8db3c4979b6d482e27bf36e8bf5e8",
+  "checks": [
+    {
+      "dataset": "development",
+      "windows": 540,
+      "maximum_probability_difference": 4.76837158203125e-07,
+      "all_predictions_match": true
+    },
+    {
+      "dataset": "S02_inspected_replay",
+      "windows": 535,
+      "maximum_probability_difference": 5.066394805908203e-07,
+      "all_predictions_match": true
+    }
+  ],
+  "input_shape": [
+    1,
+    160
+  ],
+  "on_board_verified": false,
+  "micro_runtime_verified": false
+}

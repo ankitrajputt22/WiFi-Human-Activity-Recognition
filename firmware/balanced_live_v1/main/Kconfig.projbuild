@@ -1,0 +1,9 @@
+menu "HAR live receiver"
+config HAR_TENSOR_ARENA_KB
+    int "Internal SRAM tensor arena in KiB"
+    range 8 128
+    default 64
+config HAR_LIVE_FEATURE_LOG
+    bool "Log diagnostic model inputs once per second"
+    default n
+endmenu

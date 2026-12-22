@@ -1,0 +1,10 @@
+menu "HAR replay benchmark"
+config HAR_TENSOR_ARENA_KB
+    int "Internal SRAM tensor arena size in KiB"
+    range 32 256
+    default 64
+config HAR_BENCHMARK_RUNS
+    int "Measured inference runs after warm-up"
+    range 10 1000
+    default 100
+endmenu
